@@ -1,0 +1,32 @@
+# ==============================================================================
+# ProtectionEnhancer Config File
+# ==============================================================================
+
+# Enable or disable the plugin's custom protection calculation.
+enabled: true
+
+# Enable or disable debug logging to the server console.
+debug: false
+
+# The coefficient used in the custom Protection damage reduction formula:
+# New Damage = Old Damage * (100 / (100 + (Total Protection Level * Coefficient)))
+# Default is 0.5. Higher values increase protection; lower values decrease it.
+coefficient: 0.5
+
+# List of damage causes that should NOT be reduced by protection.
+# Standard excluded causes:
+# - VOID (Void/Y-level out of bounds)
+# - SUICIDE (Self-killing commands)
+# - STARVATION (Hunger bar depletion damage)
+# - DROWNING (Out of breath under water)
+# - FREEZE (Powder snow freeze damage)
+# - SUFFOCATION (Trapped in a solid block)
+# - DRYOUT (Fish out of water, if applicable)
+# - MELTING (Snowman in warm biome, if applicable)
+excluded-causes:
+  - VOID
+  - SUICIDE
+  - STARVATION
+  - DROWNING
+  - FREEZE
+  - SUFFOCATION
