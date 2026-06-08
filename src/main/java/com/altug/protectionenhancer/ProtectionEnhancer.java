@@ -53,7 +53,7 @@ public final class ProtectionEnhancer extends JavaPlugin implements CommandExecu
     public void loadConfiguration() {
         reloadConfig();
         this.isCalculationEnabled = getConfig().getBoolean("enabled", true);
-        this.coefficient = getConfig().getDouble("coefficient", 0.5);
+        this.coefficient = getConfig().getDouble("coefficient", 10.0);
         this.excludedCauses = getConfig().getStringList("excluded-causes");
         getLogger().info("Configuration loaded. Enabled: " + isCalculationEnabled + ", Coefficient: " + coefficient);
     }
