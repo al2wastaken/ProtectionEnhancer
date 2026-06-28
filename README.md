@@ -38,8 +38,8 @@ debug: false
 
 # The coefficient used in the custom Protection damage reduction formula:
 # New Damage = Old Damage * (100 / (100 + (Total Protection Level * Coefficient)))
-# Default is 0.5. Higher values increase protection; lower values decrease it.
-coefficient: 0.5
+# Default is 10. Higher values increase protection; lower values decrease it.
+coefficient: 10
 
 # List of damage causes that should NOT be reduced by protection.
 excluded-causes:
